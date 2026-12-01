@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 4 | 3 | 0 | 7 |
+| 5 | 3 | 0 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,6 +17,7 @@ My solutions to LeetCode problems.
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [Python3](Medium/0048-rotate-image/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python3](Easy/0118-pascals-triangle/solution.py) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python3](Easy/0119-pascals-triangle-ii/solution.py) |
+| 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python3](Easy/0520-detect-capital/solution.py) |
 | 0665 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | Medium | Array | [Python3](Medium/0665-non-decreasing-array/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Java](Easy/0867-transpose-matrix/solution.java) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Python3](Easy/1572-matrix-diagonal-sum/solution.py) |
