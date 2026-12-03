@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 4 | 0 | 13 |
+| 9 | 5 | 0 | 14 |
 <!-- stats:end -->
 
 ## Problems
@@ -20,6 +20,7 @@ My solutions to LeetCode problems.
 | 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | [Python3](Medium/0238-product-of-array-except-self/solution.py) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [Python3](Easy/0509-fibonacci-number/solution.py) |
 | 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python3](Easy/0520-detect-capital/solution.py) |
+| 0560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k/) | Medium | Array, Hash Table, Prefix Sum | [Python3](Medium/0560-subarray-sum-equals-k/solution.py) |
 | 0665 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | Medium | Array | [Python3](Medium/0665-non-decreasing-array/solution.py) |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | [Python3](Easy/0724-find-pivot-index/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Java](Easy/0867-transpose-matrix/solution.java) |
