@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 5 | 0 | 14 |
+| 9 | 6 | 0 | 15 |
 <!-- stats:end -->
 
 ## Problems
@@ -17,6 +17,7 @@ My solutions to LeetCode problems.
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [Python3](Medium/0048-rotate-image/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python3](Easy/0118-pascals-triangle/solution.py) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python3](Easy/0119-pascals-triangle-ii/solution.py) |
+| 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Two Pointers, Binary Search | [Python3](Medium/0167-two-sum-ii-input-array-is-sorted/solution.py) |
 | 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | [Python3](Medium/0238-product-of-array-except-self/solution.py) |
 | 0509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | Math, Dynamic Programming, Recursion, Memoization | [Python3](Easy/0509-fibonacci-number/solution.py) |
 | 0520 | [Detect Capital](https://leetcode.com/problems/detect-capital/) | Easy | String | [Python3](Easy/0520-detect-capital/solution.py) |
