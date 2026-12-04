@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 9 | 6 | 0 | 15 |
+| 10 | 6 | 0 | 16 |
 <!-- stats:end -->
 
 ## Problems
@@ -28,4 +28,5 @@ My solutions to LeetCode problems.
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [Python3](Easy/1480-running-sum-of-1d-array/solution.py) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Python3](Easy/1572-matrix-diagonal-sum/solution.py) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | Math, Prefix Sum | [Python3](Easy/2485-find-the-pivot-integer/solution.py) |
+| 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Array, Hash Table, Sorting | [Python3](Easy/3731-find-missing-elements/solution.py) |
 <!-- problems:end -->
