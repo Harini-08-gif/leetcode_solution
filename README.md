@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 13 | 9 | 0 | 22 |
+| 14 | 9 | 0 | 23 |
 <!-- stats:end -->
 
 ## Problems
@@ -29,6 +29,7 @@ My solutions to LeetCode problems.
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | [Python3](Easy/0724-find-pivot-index/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Java](Easy/0867-transpose-matrix/solution.java) |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [Python3](Easy/1185-day-of-the-week/solution.py) |
+| 1232 | [Check If It Is a Straight Line](https://leetcode.com/problems/check-if-it-is-a-straight-line/) | Easy | Array, Math, Geometry | [Python3](Easy/1232-check-if-it-is-a-straight-line/solution.py) |
 | 1343 | [Number of Sub-arrays of Size K and Average Greater than or Equal to Threshold](https://leetcode.com/problems/number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium | Array, Sliding Window | [Python3](Medium/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/solution.py) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [Python3](Easy/1480-running-sum-of-1d-array/solution.py) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Python3](Easy/1572-matrix-diagonal-sum/solution.py) |
