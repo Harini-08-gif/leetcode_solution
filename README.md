@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 15 | 9 | 0 | 24 |
+| 15 | 10 | 0 | 25 |
 <!-- stats:end -->
 
 ## Problems
@@ -34,6 +34,7 @@ My solutions to LeetCode problems.
 | 1394 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array/) | Easy | Array, Hash Table, Counting | [Python3](Easy/1394-find-lucky-integer-in-an-array/solution.py) |
 | 1480 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/) | Easy | Array, Prefix Sum | [Python3](Easy/1480-running-sum-of-1d-array/solution.py) |
 | 1572 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum/) | Easy | Array, Matrix | [Python3](Easy/1572-matrix-diagonal-sum/solution.py) |
+| 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [Python3](Medium/2295-replace-elements-in-an-array/solution.py) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | Math, Prefix Sum | [Python3](Easy/2485-find-the-pivot-integer/solution.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [Python3](Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Array, Hash Table, Sorting | [Python3](Easy/3731-find-missing-elements/solution.py) |
