@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 16 | 10 | 0 | 26 |
+| 16 | 11 | 0 | 27 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [Python3](Medium/0016-3sum-closest/solution.py) |
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | [Python3](Medium/0019-remove-nth-node-from-end-of-list/solution.py) |
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [Python3](Medium/0048-rotate-image/solution.py) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python3](Medium/0054-spiral-matrix/solution.py) |
