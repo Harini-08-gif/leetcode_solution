@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 16 | 11 | 0 | 27 |
+| 16 | 11 | 1 | 28 |
 <!-- stats:end -->
 
 ## Problems
@@ -19,6 +19,7 @@ My solutions to LeetCode problems.
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python3](Medium/0054-spiral-matrix/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python3](Easy/0118-pascals-triangle/solution.py) |
 | 0119 | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | Easy | Array, Dynamic Programming | [Python3](Easy/0119-pascals-triangle-ii/solution.py) |
+| 0149 | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | Hard | Array, Hash Table, Math, Geometry, Euclidean Algorithm, Greatest Common Divisor | [Python3](Hard/0149-max-points-on-a-line/solution.py) |
 | 0167 | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | Medium | Array, Two Pointers, Binary Search | [Python3](Medium/0167-two-sum-ii-input-array-is-sorted/solution.py) |
 | 0238 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum | [Python3](Medium/0238-product-of-array-except-self/solution.py) |
 | 0292 | [Nim Game](https://leetcode.com/problems/nim-game/) | Easy | Math, Brainteaser, Minimax, Game Theory, Nim Game, Impartial Game | [Python3](Easy/0292-nim-game/solution.py) |
