@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 17 | 11 | 1 | 29 |
+| 17 | 12 | 1 | 30 |
 <!-- stats:end -->
 
 ## Problems
@@ -15,6 +15,7 @@ My solutions to LeetCode problems.
 |---|---|---|---|---|
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [Python3](Medium/0016-3sum-closest/solution.py) |
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | [Python3](Medium/0019-remove-nth-node-from-end-of-list/solution.py) |
+| 0043 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | [Python](Medium/0043-multiply-strings/solution.py) |
 | 0048 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | Medium | Array, Math, Matrix | [Python3](Medium/0048-rotate-image/solution.py) |
 | 0054 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Medium | Array, Matrix, Simulation | [Python3](Medium/0054-spiral-matrix/solution.py) |
 | 0118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | Easy | Array, Dynamic Programming | [Python3](Easy/0118-pascals-triangle/solution.py) |
