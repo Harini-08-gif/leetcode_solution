@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 18 | 13 | 1 | 32 |
+| 18 | 14 | 1 | 33 |
 <!-- stats:end -->
 
 ## Problems
@@ -45,4 +45,5 @@ My solutions to LeetCode problems.
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | Math, Prefix Sum | [Python3](Easy/2485-find-the-pivot-integer/solution.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [Python3](Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Array, Hash Table, Sorting | [Python3](Easy/3731-find-missing-elements/solution.py) |
+| 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Array, Enumeration | [Python3](Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) |
 <!-- problems:end -->
