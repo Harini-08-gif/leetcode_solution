@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 19 | 14 | 1 | 34 |
+| 20 | 14 | 1 | 35 |
 <!-- stats:end -->
 
 ## Problems
@@ -30,6 +30,7 @@ My solutions to LeetCode problems.
 | 0643 | [Maximum Average Subarray I](https://leetcode.com/problems/maximum-average-subarray-i/) | Easy | Array, Sliding Window | [Python3](Easy/0643-maximum-average-subarray-i/solution.py) |
 | 0665 | [Non-decreasing Array](https://leetcode.com/problems/non-decreasing-array/) | Medium | Array | [Python3](Medium/0665-non-decreasing-array/solution.py) |
 | 0724 | [Find Pivot Index](https://leetcode.com/problems/find-pivot-index/) | Easy | Array, Prefix Sum | [Python3](Easy/0724-find-pivot-index/solution.py) |
+| 0744 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target/) | Easy | Array, Binary Search | [Python3](Easy/0744-find-smallest-letter-greater-than-target/solution.py) |
 | 0867 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix/) | Easy | Array, Matrix, Simulation | [Java](Easy/0867-transpose-matrix/solution.java) |
 | 1002 | [Find Common Characters](https://leetcode.com/problems/find-common-characters/) | Easy | Array, Hash Table, String | [Python3](Easy/1002-find-common-characters/solution.py) |
 | 1185 | [Day of the Week](https://leetcode.com/problems/day-of-the-week/) | Easy | Math | [Python3](Easy/1185-day-of-the-week/solution.py) |
