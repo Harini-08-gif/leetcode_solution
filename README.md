@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 20 | 14 | 1 | 35 |
+| 21 | 14 | 1 | 36 |
 <!-- stats:end -->
 
 ## Problems
@@ -13,6 +13,7 @@ My solutions to LeetCode problems.
 <!-- problems:start -->
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
+| 0013 | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | Easy | Hash Table, Math, String | [Python](Easy/0013-roman-to-integer/solution.py) |
 | 0016 | [3Sum Closest](https://leetcode.com/problems/3sum-closest/) | Medium | Array, Two Pointers, Sorting | [Python3](Medium/0016-3sum-closest/solution.py) |
 | 0019 | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | Linked List, Two Pointers | [Python3](Medium/0019-remove-nth-node-from-end-of-list/solution.py) |
 | 0043 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | Medium | Math, String, Simulation | [Python](Medium/0043-multiply-strings/solution.py) |
