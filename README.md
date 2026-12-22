@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 21 | 14 | 1 | 36 |
+| 22 | 14 | 1 | 37 |
 <!-- stats:end -->
 
 ## Problems
@@ -46,6 +46,7 @@ My solutions to LeetCode problems.
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | [Python](Medium/1992-find-all-groups-of-farmland/solution.py) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [Python3](Medium/2295-replace-elements-in-an-array/solution.py) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | Math, Prefix Sum | [Python3](Easy/2485-find-the-pivot-integer/solution.py) |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Hash Table, String, Greedy, Sorting, Counting | [Python3](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.py) |
 | 3561 | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | String, Stack, Simulation | [Python3](Medium/3561-resulting-string-after-adjacent-removals/solution.py) |
 | 3731 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements/) | Easy | Array, Hash Table, Sorting | [Python3](Easy/3731-find-missing-elements/solution.py) |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium | Array, Enumeration | [Python3](Medium/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/solution.py) |
