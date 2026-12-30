@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 24 | 15 | 1 | 40 |
+| 25 | 15 | 1 | 41 |
 <!-- stats:end -->
 
 ## Problems
@@ -46,6 +46,7 @@ My solutions to LeetCode problems.
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | String | [Python3](Easy/1844-replace-all-digits-with-characters/solution.py) |
 | 1952 | [Three Divisors](https://leetcode.com/problems/three-divisors/) | Easy | Math, Enumeration, Number Theory, Prime Factorization, Sieve Theory | [Python3](Easy/1952-three-divisors/solution.py) |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | Array, Depth-First Search, Breadth-First Search, Matrix | [Python](Medium/1992-find-all-groups-of-farmland/solution.py) |
+| 2053 | [Kth Distinct String in an Array](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | Array, Hash Table, String, Counting | [Python3](Easy/2053-kth-distinct-string-in-an-array/solution.py) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | Array, Hash Table, Simulation | [Python3](Medium/2295-replace-elements-in-an-array/solution.py) |
 | 2485 | [Find the Pivot Integer](https://leetcode.com/problems/find-the-pivot-integer/) | Easy | Math, Prefix Sum | [Python3](Easy/2485-find-the-pivot-integer/solution.py) |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | Hash Table, String, Greedy, Sorting, Counting | [Python3](Easy/3545-minimum-deletions-for-at-most-k-distinct-characters/solution.py) |
